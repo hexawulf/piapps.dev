@@ -1,4 +1,4 @@
-import { projects } from './src/data/projects.js?v=3';
+import { projects } from './src/data/projects.js?v=4';
 
 const APP_RELEASE = {
   version: 'v1.1.0',
@@ -7,6 +7,15 @@ const APP_RELEASE = {
 };
 
 const alsoHosted = [
+  {
+    icon: '✂️',
+    title: 'SnippetMate',
+    description: 'Keep-inspired snippet manager with private Google sign-in, labels, full-text search, and Markdown or JSON import/export.',
+    liveLink: 'https://snippetmate.com',
+    codeLink: 'https://github.com/hexawulf/SnippetMate',
+    version: 'v3.0.0',
+    releaseLink: 'https://github.com/hexawulf/SnippetMate/releases/tag/v3.0.0',
+  },
   {
     icon: '📚',
     title: 'Reading Habit Tracker',
@@ -245,6 +254,18 @@ function renderAlsoHosted() {
           'Source',
           ICONS.code,
           `View ${app.title} source code on GitHub`
+        )
+      );
+    }
+
+    if (app.version && app.releaseLink) {
+      links.appendChild(
+        createExternalAnchor(
+          app.releaseLink,
+          'mini-link mini-link-muted',
+          app.version,
+          ICONS.tag,
+          `${app.title} release ${app.version}`
         )
       );
     }
