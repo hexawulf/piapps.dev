@@ -1,4 +1,4 @@
-import { projects } from './src/data/projects.js?v=2';
+import { projects } from './src/data/projects.js?v=3';
 
 const APP_RELEASE = {
   version: 'v1.1.0',
@@ -27,13 +27,6 @@ const alsoHosted = [
     description: 'Interactive probability distribution calculators and plots.',
     liveLink: 'https://p05.dev',
     codeLink: 'https://github.com/hexawulf/p05.dev',
-  },
-  {
-    icon: '✂️',
-    title: 'SnippetMate',
-    description: 'Paste, tag, and full-text search your web and code snippets.',
-    liveLink: 'https://snippetmate.com',
-    codeLink: 'https://github.com/hexawulf/SnippetMate',
   },
 ];
 
