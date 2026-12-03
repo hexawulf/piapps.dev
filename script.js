@@ -10,11 +10,11 @@ const alsoHosted = [
   {
     icon: '✂️',
     title: 'SnippetMate',
-    description: 'Keep-inspired snippet manager with private Google sign-in, labels, full-text search, and Markdown or JSON import/export.',
+    description: 'News-reading passage clipper with notes, bookmarklet & Android share capture, Sources and tag filters, a no-login /demo, and Markdown/JSON import/export.',
     liveLink: 'https://snippetmate.com',
     codeLink: 'https://github.com/hexawulf/SnippetMate',
-    version: 'v3.0.0',
-    releaseLink: 'https://github.com/hexawulf/SnippetMate/releases/tag/v3.0.0',
+    version: 'v4.0.0',
+    releaseLink: 'https://github.com/hexawulf/SnippetMate/releases/tag/v4.0.0',
   },
   {
     icon: '📚',
