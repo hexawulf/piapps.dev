@@ -26,7 +26,7 @@ const alsoHosted = [
   {
     icon: '📊',
     title: 'TableTamer',
-    description: 'Search, sort, edit, and export CSV tables in your browser.',
+    description: 'Filter, summarize, clean, and export CSV tables in your browser.',
     liveLink: 'https://tabletamer.piapps.dev',
     codeLink: 'https://github.com/hexawulf/tabletamer',
   },
