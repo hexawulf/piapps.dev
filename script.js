@@ -33,7 +33,7 @@ const alsoHosted = [
   {
     icon: '📈',
     title: 'p05.dev',
-    description: 'Interactive probability distribution calculators and plots.',
+    description: 'Probability & statistics workbench: 14 distributions, hypothesis tests, MLE fitting, joint distributions.',
     liveLink: 'https://p05.dev',
     codeLink: 'https://github.com/hexawulf/p05.dev',
   },
