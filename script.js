@@ -19,7 +19,7 @@ const alsoHosted = [
   {
     icon: '📚',
     title: 'Reading Habit Tracker',
-    description: 'Visualize your reading life from a Goodreads export.',
+    description: 'Visualize your reading life from a Goodreads export, or try the demo library.',
     liveLink: 'https://mybooks.piapps.dev',
     codeLink: 'https://github.com/hexawulf/reading-habit-tracker',
   },
