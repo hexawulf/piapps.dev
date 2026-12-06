@@ -11,16 +11,6 @@ export const projects = [
     releaseLink: 'https://github.com/hexawulf/PiDeck/releases/tag/v3.2.1',
   },
   {
-    icon: '⏱️',
-    title: 'PiTasker',
-    description: 'A crontab builder for my Linux fleet. Small read-only agents pull in every crontab and systemd timer. I edit jobs with a plain-language schedule builder, lint and a 24-hour timeline, then paste a hash-guarded install snippet on the node. PiTasker itself never writes a crontab or runs a job.',
-    techStack: ['React 19', 'TypeScript', 'Vite', 'Tailwind', 'Express', 'PostgreSQL', 'Drizzle', 'Playwright'],
-    codeLink: 'https://github.com/hexawulf/PiTasker',
-    liveLink: 'https://pitasker.dev',
-    version: 'v4.0.2',
-    releaseLink: 'https://github.com/hexawulf/PiTasker/releases/tag/v4.0.2',
-  },
-  {
     icon: '🐳',
     title: 'ContainerYard',
     description: 'Log-first Docker observability: real-time log streaming, Compose stack views and per-container metrics across several Docker and cAdvisor hosts, with roles and an audit log. Ships as a multi-arch image (amd64 and arm64) on Docker Hub, with SBOM and provenance from CI.',
@@ -30,6 +20,16 @@ export const projects = [
     version: 'v6.2.1',
     releaseLink: 'https://github.com/hexawulf/ContainerYard/releases/tag/v6.2.1',
     dockerLink: 'https://hub.docker.com/r/0xwulf/containeryard',
+  },
+  {
+    icon: '⏱️',
+    title: 'PiTasker',
+    description: 'A crontab builder for my Linux fleet. Small read-only agents pull in every crontab and systemd timer. I edit jobs with a plain-language schedule builder, lint and a 24-hour timeline, then paste a hash-guarded install snippet on the node. PiTasker itself never writes a crontab or runs a job.',
+    techStack: ['React 19', 'TypeScript', 'Vite', 'Tailwind', 'Express', 'PostgreSQL', 'Drizzle', 'Playwright'],
+    codeLink: 'https://github.com/hexawulf/PiTasker',
+    liveLink: 'https://pitasker.dev',
+    version: 'v4.0.2',
+    releaseLink: 'https://github.com/hexawulf/PiTasker/releases/tag/v4.0.2',
   },
   {
     icon: '🔐',
