@@ -1,0 +1,23 @@
+# piapps.dev
+
+> piapps.dev is the landing page for the self-hosted web apps that 0xWulf builds and runs on a Raspberry Pi 5 homelab. Each card links to the live app, its source code and its latest release.
+
+The page is plain HTML, CSS and JavaScript with no build step and no third-party fonts. Every listed app is open source on GitHub.
+
+## Apps
+- [PiDeck](https://pideck.dev/): dashboard for a fleet of Raspberry Pi and Linux hosts
+- [ContainerYard](https://containeryard.org/): log-first Docker observability dashboard
+- [PiTasker](https://pitasker.dev/): read-only crontab viewer and crontab builder
+- [KeyJolt](https://keyjolt.dev/): PGP and SSH key pair generator
+- [py-scratchpad](https://py-scratchpad.com/): browser-only Python scratchpad (Pyodide)
+- [sql-scratchpad](https://sql-scratchpad.com/): SQL playground with disposable MariaDB workspaces
+- [CodePatchwork](https://codepatchwork.com/): keyboard-first code snippet library
+- [MarkdownMate](https://markdownmate.org/): local-first Markdown editor
+- [Stocky](https://github.com/hexawulf/stocky): self-hosted homelab hardware inventory
+
+## Source
+- [piapps.dev on GitHub](https://github.com/hexawulf/piapps.dev): source of this page (MIT)
+- [GitHub profile](https://github.com/hexawulf): all public repositories
+
+## Optional
+- [0xwulf.dev](https://0xwulf.dev/): portfolio of the author, with more projects
