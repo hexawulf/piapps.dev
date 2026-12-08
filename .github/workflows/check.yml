@@ -28,6 +28,8 @@ jobs:
         run: |
           test -f robots.txt
           test -f sitemap.xml
+          test -f llms.txt
+          grep -Fxq '# piapps.dev' llms.txt
           grep -Fq '<link rel="canonical" href="https://piapps.dev/">' index.html
           grep -Fq 'Sitemap: https://piapps.dev/sitemap.xml' robots.txt
           grep -Fq '<loc>https://piapps.dev/</loc>' sitemap.xml
