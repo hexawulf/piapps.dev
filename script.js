@@ -1,4 +1,4 @@
-import { projects } from './src/data/projects.js?v=16';
+import { projects } from './src/data/projects.js?v=17';
 
 const APP_RELEASE = {
   version: 'v1.1.0',
