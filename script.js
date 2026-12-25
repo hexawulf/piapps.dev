@@ -1,4 +1,4 @@
-import { projects } from './src/data/projects.js?v=26';
+import { projects } from './src/data/projects.js?v=27';
 
 const APP_RELEASE = {
   version: 'v1.1.0',
@@ -13,8 +13,8 @@ const alsoHosted = [
     description: 'News-reading passage clipper with notes, bookmarklet & Android share capture, Sources and tag filters, a no-login /demo, and Markdown/JSON import/export.',
     liveLink: 'https://snippetmate.com',
     codeLink: 'https://github.com/hexawulf/SnippetMate',
-    version: 'v4.0.0',
-    releaseLink: 'https://github.com/hexawulf/SnippetMate/releases/tag/v4.0.0',
+    version: 'v4.0.1',
+    releaseLink: 'https://github.com/hexawulf/SnippetMate/releases/tag/v4.0.1',
   },
   {
     icon: '📚',
